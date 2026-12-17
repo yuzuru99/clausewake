@@ -8,7 +8,7 @@ Built with SubQ Savant (`subq-savant-1.4`) for the [Contextmaxxing competition](
 
 ![Savant got 10/10 with the whole 856-page tender; top-8 search scored 7/10 at best](media/clausewake-results.png)
 
-**Live demo:** https://clausewake.vercel.app (mirror: https://huggingface.co/spaces/zuruyu/clausewake) · Demo video with narration: [media/clausewake-demo.mp4](media/clausewake-demo.mp4) (41 s).
+**Live demo:** https://clausewake.up.railway.app · Demo video with narration: [media/clausewake-demo.mp4](media/clausewake-demo.mp4) (41 s).
 
 ## Try it on any tender
 
@@ -81,4 +81,4 @@ gunicorn --bind 127.0.0.1:8080 service:app   # or: docker build -t clausewake . 
 
 `GET /` serves the showcase from saved results. `POST /analyze` with `{"urls": [...]}`, or `POST /analyze-files` with PDFs as `multipart/form-data`, starts a live analysis and returns a job id; `GET /jobs/<id>` reports progress and results. Live analysis needs `SUBQ_API_KEY` set as a runtime secret (`docker run -e SUBQ_API_KEY=...`); without it `/analyze` returns 503 and the saved results still work.
 
-To host it on Hugging Face Spaces, with an optional static copy of the showcase on Vercel, see [DEPLOY.md](DEPLOY.md).
+To host it on Railway (or another Docker container host), with an optional static copy of the showcase on Vercel, see [DEPLOY.md](DEPLOY.md).

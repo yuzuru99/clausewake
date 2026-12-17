@@ -2,7 +2,7 @@
 # Build deployable folders under dist/:
 #   dist/hf-space/  the full app (live analysis + uploads) for a Hugging Face Docker Space
 #   dist/vercel/    a static copy of the showcase whose live box calls the backend at $1
-# Usage: sh deploy/build.sh [https://<user>-clausewake.hf.space]
+# Usage: sh deploy/build.sh [https://clausewake.up.railway.app]
 set -eu
 cd "$(dirname "$0")/.."
 API="${1:-}"

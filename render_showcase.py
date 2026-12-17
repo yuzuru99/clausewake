@@ -185,7 +185,7 @@ $("go").onclick = async () => {{
 if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser(description='Render the ClauseWake showcase page.')
-    parser.add_argument('--api', default='', help='Backend origin for a static deploy, e.g. https://user-clausewake.hf.space')
+    parser.add_argument('--api', default='', help='Backend origin for a static deploy, e.g. https://clausewake.up.railway.app')
     parser.add_argument('--out', type=Path, default=ROOT / 'showcase.html')
     args = parser.parse_args()
     main(args.api, args.out)
