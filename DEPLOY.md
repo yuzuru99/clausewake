@@ -7,7 +7,9 @@ ClauseWake has two parts:
 
 Vercel Functions stop after 300 seconds on the Hobby plan and accept request bodies up to 4.5 MB, so Vercel can host the static showcase but cannot run the app itself.
 
-## 1. The app on Hugging Face Spaces (free)
+## 1. The app on Hugging Face Spaces
+
+As of December 2026, Docker Spaces on the free CPU tier need a Hugging Face PRO subscription; creating one on a free account returns HTTP 402. Static Spaces stay free and can host the showcase, as in step 2. On a free account, run the app on Render, Railway, Fly.io or Cloud Run instead.
 
 ```sh
 sh deploy/build.sh

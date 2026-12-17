@@ -6,7 +6,7 @@ colorTo: blue
 sdk: docker
 app_port: 7860
 pinned: false
-short_description: Find what tender addenda changed, quote-verified, via SubQ Savant
+short_description: What tender addenda changed, via SubQ Savant
 ---
 
 # ClauseWake
@@ -15,4 +15,4 @@ ClauseWake reads a whole tender or contract packet with SubQ Savant, then report
 
 Paste PDF links or upload PDFs on the page. Live analysis needs the `SUBQ_API_KEY` secret set in this Space's settings.
 
-Source and evaluation: see the GitHub repository linked from the page.
+Source code and evaluation: https://github.com/yuzuru99/clausewake

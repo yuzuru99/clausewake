@@ -8,7 +8,7 @@ Built with SubQ Savant (`subq-savant-1.4`) for the [Contextmaxxing competition](
 
 ![Savant got 10/10 with the whole 856-page tender; top-8 search scored 7/10 at best](media/clausewake-results.png)
 
-Demo video with narration: [media/clausewake-demo.mp4](media/clausewake-demo.mp4) (41 s).
+**Live demo:** https://clausewake.vercel.app (mirror: https://huggingface.co/spaces/zuruyu/clausewake) · Demo video with narration: [media/clausewake-demo.mp4](media/clausewake-demo.mp4) (41 s).
 
 ## Try it on any tender
 
