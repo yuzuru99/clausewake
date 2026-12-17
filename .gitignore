@@ -1,0 +1,7 @@
+__pycache__/
+packets/*/*.pdf
+showcase-mobile.png
+packets/*/embeddings-*.npy
+dist/
+try-uud.png
+try-upload.png

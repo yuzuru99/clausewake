@@ -1,0 +1,16 @@
+{
+  "changes": [
+    {
+      "title": "Opening date stated by Addendum I (not necessarily final)",
+      "before": null,
+      "after": "April 5, 2024 at 2:00 PM CST, as printed",
+      "citations": [{"document": "D1", "page": 1, "quote": "THE OPENING DATE IS HEREBY EXTENDED TO APRIL 5, 2024, at 2:00 PM CST"}]
+    },
+    {
+      "title": "Revised bid bond terms",
+      "before": null,
+      "after": "$2500.00 bond, valid for 180 days after the bid submission deadline",
+      "citations": [{"document": "D1", "page": 1, "quote": "in the amount of $2500.00. The Bid Bond shall be valid for 180 days following the deadline for submission of bids."}]
+    }
+  ]
+}

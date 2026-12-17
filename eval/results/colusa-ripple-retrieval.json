@@ -1,0 +1,184 @@
+{
+  "arm": "retrieval",
+  "pages_sent": 23,
+  "seconds": 145.6,
+  "prompt_tokens": 12559,
+  "findings": [
+    {
+      "issue": "Volume 1 cover still shows the old bid opening date.",
+      "addendum_item": "Item 1",
+      "stale_text": {
+        "document": "D1",
+        "page": 1,
+        "quote": "BID OPENING – August 20th, 2026, 3:00p.m. at City Hall"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "The bid opening date is extended to August 27th, 2026."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Volume 2 cover still shows the old bid opening date.",
+      "addendum_item": "Item 1",
+      "stale_text": {
+        "document": "D2",
+        "page": 1,
+        "quote": "BID OPENING – August 20th, 2026, 3:00p.m. at City Hall"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "The bid opening date is extended to August 27th, 2026."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Article 17 still states the old 40% contractor-performed minimum.",
+      "addendum_item": "Item 2",
+      "stale_text": {
+        "document": "D1",
+        "page": 14,
+        "quote": "The Contractor shall perform at least 40 % of the Contract Bid Amount."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “40%” with “50%”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Article 17 still uses 40% for the subcontracted-work cap.",
+      "addendum_item": "Item 2",
+      "stale_text": {
+        "document": "D1",
+        "page": 14,
+        "quote": "If the sum of such percentages exceeds 40 %"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “40%” with “50%”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Bid Proposal still lists DBE Forms as item 14.",
+      "addendum_item": "Item 3",
+      "stale_text": {
+        "document": "D1",
+        "page": 23,
+        "quote": "14. DBE FORMS"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "DELETE item “14. DBE FORMS”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Articles of Agreement Article 1 still lists DBE Forms as item xiv.",
+      "addendum_item": "Item 5",
+      "stale_text": {
+        "document": "D1",
+        "page": 60,
+        "quote": "xiv. DBE Forms"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "DELETE item “xiv. DBE Forms”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Form 10 still references the superseded “2-3 SUBCONTRACTS” definition in its first paragraph.",
+      "addendum_item": "Item 4",
+      "stale_text": {
+        "document": "D1",
+        "page": 51,
+        "quote": "as defined in 2-3 SUBCONTRACTS of the Standard Specifications"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “2-3 SUBCONTRACTS”"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Form 10 still references the superseded “2-3 SUBCONTRACTS” provision in its second paragraph.",
+      "addendum_item": "Item 4",
+      "stale_text": {
+        "document": "D1",
+        "page": 51,
+        "quote": "No subcontractor shall perform work in excess of the amount specified in 2-3 SUBCONTRACTS"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “2-3 SUBCONTRACTS”"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Form 10 still calls for a suppliers list even though the addendum says suppliers listing is not required.",
+      "addendum_item": "Item 4",
+      "stale_text": {
+        "document": "D1",
+        "page": 51,
+        "quote": "The following is a list of subcontractors and suppliers"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "Note: Suppliers listing is not required."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Section 02450 still specifies the old gate operator requirements and manufacturer list.",
+      "addendum_item": "Item 8",
+      "stale_text": {
+        "document": "D2",
+        "page": 173,
+        "quote": "Gate operators shall be 120V, ½ HP, UPS battery backup, with keypad and KNOX key access."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE Section 02450-2.06 WITH “Gate operators shall be 120V, with keypad and KNOX key access from the exterior side."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Filter Fabric still refers to the Geotechnical Report as Appendix B, but the addendum adds Appendix B as City Standard Details; the Volume 1 TOC identifies the Geotechnical Report as Appendix A.",
+      "addendum_item": "Item 17",
+      "stale_text": {
+        "document": "D2",
+        "page": 183,
+        "quote": "Refer to the Geotechnical Report in Appendix B of the Contract Documents for additional requirements."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "ADD attached Appendix B: City Standard Details"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    }
+  ]
+}

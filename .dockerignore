@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!requirements.txt
+!requirements-service.txt
+!clausewake.py
+!service.py
+!ingest.py
+!demo-replay.json
+!clausewake-demo.html
+!showcase.html
+!sources/
+sources/*
+!sources/addendum.pdf
+!sources/tabulation.pdf

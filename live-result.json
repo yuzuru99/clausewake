@@ -1,0 +1,55 @@
+{
+  "mode": "savant",
+  "documents": {
+    "D1": "addendum.pdf",
+    "D2": "tabulation.pdf"
+  },
+  "changes": [
+    {
+      "title": "Bid opening date announced by Addendum I",
+      "before": "March 29, 2024",
+      "after": "April 5, 2024, at 2:00 PM CST",
+      "citations": [
+        {
+          "document": "D1",
+          "page": 1,
+          "quote": "Scheduled to Close: March 29, 2024"
+        },
+        {
+          "document": "D1",
+          "page": 1,
+          "quote": "THE OPENING DATE IS HEREBY EXTENDED TO APRIL 5, 2024, at 2:00 PM CST"
+        }
+      ]
+    },
+    {
+      "title": "Actual bid opening date recorded by bid tabulation",
+      "before": "April 5, 2024, at 2:00 PM CST",
+      "after": "April 12, 2024",
+      "citations": [
+        {
+          "document": "D1",
+          "page": 1,
+          "quote": "THE OPENING DATE IS HEREBY EXTENDED TO APRIL 5, 2024, at 2:00 PM CST"
+        },
+        {
+          "document": "D2",
+          "page": 1,
+          "quote": "Opened: April 12, 2024"
+        }
+      ]
+    },
+    {
+      "title": "Bid bond terms revised in Section 005 – Supplemental Terms and Conditions",
+      "before": null,
+      "after": "Bid bond required in the amount of $2,500.00, payable to the City of San Antonio, from a corporate surety acceptable to City and licensed under the Texas Insurance Code and listed on the Treasury’s Circular 570; valid for 180 days after the bid submission deadline; must be accompanied by an original signed and notarized Power-of-Attorney with the issuing surety’s seal showing the signatory is a designated Attorney-in-Fact; proposals without a Bid Bond are disqualified.",
+      "citations": [
+        {
+          "document": "D1",
+          "page": 1,
+          "quote": "Bid Bonds: Contractor must submit a bid bond, in a form acceptable to City, made payable to the City of San Antonio, executed by a corporate surety acceptable to City who is licensed pursuant to the Texas Insurance Code and listed on the United States Department of the Treasury’s Listing of Approved Sureties (Dept. Circular 570) in the amount of $2500.00. The Bid Bond shall be valid for 180 days following the deadline for submission of bids.  The Bid Bond must be accompanied by an original signed and notarized Power-of-Attorney bearing the seal of the issuing surety company and reflecting that the signatory to the bond is a designated Attorney-in-Fact.  If Bidder is not selected, City will not collect on the bond, but will keep the original document pursuant to the Local Government Records Act and applicable retention schedule. Any proposals received without a Bid Bond will be disqualified."
+        }
+      ]
+    }
+  ]
+}

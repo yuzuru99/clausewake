@@ -1,0 +1,280 @@
+{
+  "arm": "full",
+  "pages_sent": 856,
+  "seconds": 175.0,
+  "prompt_tokens": 484906,
+  "findings": [
+    {
+      "issue": "Cover still shows the original bid opening date; Addendum 1 extends it.",
+      "addendum_item": "Item 1 (bid opening date)",
+      "stale_text": {
+        "document": "D1",
+        "page": 1,
+        "quote": "BID OPENING – August 20th, 2026, 3:00p.m. at City Hall"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "The bid opening date is extended to August 27th, 2026."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Notice Inviting Sealed Bids still states the original bid opening date.",
+      "addendum_item": "Item 1 (bid opening date)",
+      "stale_text": {
+        "document": "D1",
+        "page": 6,
+        "quote": "Up to the hour of 3:00 p.m., on the 20th day of August 2026"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "The bid opening date is extended to August 27th, 2026."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Question cutoff date is stale; Addendum 1 extends it.",
+      "addendum_item": "Item 1 (question cutoff date)",
+      "stale_text": {
+        "document": "D1",
+        "page": 9,
+        "quote": "The City will not accept written questions beyond August 7th, 2026 at 5p.m."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "The question cut-off date is extended to August 14th, 2026."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Contractor self-performance requirement still says 40%; Addendum 1 changes it to 50%.",
+      "addendum_item": "Item 2 (subcontracting limit)",
+      "stale_text": {
+        "document": "D1",
+        "page": 14,
+        "quote": "The Contractor shall perform at least 40 % of the Contract Bid Amount."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “40%” with “50%”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Subcontracting-limit rejection language still uses 40%; Addendum 1 changes it to 50%.",
+      "addendum_item": "Item 2 (subcontracting limit)",
+      "stale_text": {
+        "document": "D1",
+        "page": 14,
+        "quote": "If the sum of such percentages exceeds 40 %, the OWNER may treat the bid as non-responsive and reject it on that basis."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “40%” with “50%”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Bid Proposal still lists DBE forms, which Addendum 1 deletes.",
+      "addendum_item": "Item 3 (delete DBE Forms from 00410-1)",
+      "stale_text": {
+        "document": "D1",
+        "page": 23,
+        "quote": "14. DBE FORMS"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "DELETE item “14. DBE FORMS”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Articles of Agreement still list DBE Forms, which Addendum 1 deletes.",
+      "addendum_item": "Item 5 (delete DBE Forms from Articles)",
+      "stale_text": {
+        "document": "D1",
+        "page": 60,
+        "quote": "xiv. DBE Forms"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "DELETE item “xiv. DBE Forms”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Form 10 still refers to “2-3 SUBCONTRACTS”; Addendum 1 replaces that reference.",
+      "addendum_item": "Item 4 (Form 10 reference)",
+      "stale_text": {
+        "document": "D1",
+        "page": 51,
+        "quote": "as defined in 2-3 SUBCONTRACTS of the Standard Specifications"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “2-3 SUBCONTRACTS” WITH “Section 00200 Article 17 Paragraphs 2 and 3”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Agreement still states 150 working days; Addendum 1 changes it to 365 calendar days.",
+      "addendum_item": "Item 6 (contract time)",
+      "stale_text": {
+        "document": "D1",
+        "page": 61,
+        "quote": "diligently prosecute the work to completion within one hundred and fifty working days of said Notice to Proceed."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “one hundred and fifty working days” WITH “three hundred and sixty-five calendar days”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Technical specification still refers to 365 working days, inconsistent with the addendum’s 365 calendar days.",
+      "addendum_item": "Item 6 (contract time)",
+      "stale_text": {
+        "document": "D2",
+        "page": 22,
+        "quote": "within 365 working days after the commencement date stated in the Notice to Proceed."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "REPLACE “one hundred and fifty working days” WITH “three hundred and sixty-five calendar days”."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Bid Schedule total still reflects 11 bid items; Addendum 1 adds Dewatering and makes 12 items.",
+      "addendum_item": "Item 7 (revised Bid Schedule and Bid Item Descriptions)",
+      "stale_text": {
+        "document": "D1",
+        "page": 26,
+        "quote": "TOTAL COST (BID Summation Items 1-11)"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "Note: Dewatering was added to the bid schedule as its own bid item. There are now 12 bid items."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Bid Schedule summary line still reflects 11 bid items.",
+      "addendum_item": "Item 7 (revised Bid Schedule and Bid Item Descriptions)",
+      "stale_text": {
+        "document": "D1",
+        "page": 27,
+        "quote": "Bid Schedule (ITEM 1-11) Total:"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 1,
+        "quote": "Note: Dewatering was added to the bid schedule as its own bid item. There are now 12 bid items."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Gate operator requirements are stale; Addendum 1 replaces Section 02450-2.06.",
+      "addendum_item": "Item 8 (gate operators)",
+      "stale_text": {
+        "document": "D2",
+        "page": 173,
+        "quote": "Gate operators shall be 120V, ½ HP, UPS battery backup, with keypad and KNOX key access."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "Operators shall be SlideSmart CNX, or SlideDriver, by HySecurity, Kent, WA, or equal.”"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Ductile-iron lining text still omits Perma Shield 431 and “or equal”; Addendum 1 revises Section 15062.",
+      "addendum_item": "Item 12 (revised Section 15062)",
+      "stale_text": {
+        "document": "D2",
+        "page": 397,
+        "quote": "Pipe shall have PROTECTO 401 lining for raw sewage service and bituminous coated mortor lining for all other service."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "Note: Perma Shield 431 and “or equal” was added to lining options."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "HVAC filter requirement remains in D2 although Addendum 1 deletes Section 15790-2.02.H.",
+      "addendum_item": "Item 13 (delete 15790-2.02.H)",
+      "stale_text": {
+        "document": "D2",
+        "page": 450,
+        "quote": "H. Filters:  Filters shall be included as standard, washable low velocity filters."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "DELETE Section 15790-2.02.H"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "D2 still treats Appendix B as the geotechnical report, but Addendum 1 adds Appendix B as City Standard Details.",
+      "addendum_item": "Item 17 (Appendix B)",
+      "stale_text": {
+        "document": "D2",
+        "page": 98,
+        "quote": "A copy of this report is included in Appendix B of the Contract Documents."
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "ADD attached Appendix B: City Standard Details to Contract Documents"
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    },
+    {
+      "issue": "Piping legend still identifies K as C900 PVC; revised Section 15010 identifies K as DR 18 C900 PVC.",
+      "addendum_item": "Item 11 (revised Section 15010)",
+      "stale_text": {
+        "document": "D2",
+        "page": 382,
+        "quote": "K C900 PVC 15071"
+      },
+      "addendum_text": {
+        "document": "D3",
+        "page": 2,
+        "quote": "Note: Pipe Schedule was revised."
+      },
+      "stale_verified": true,
+      "addendum_verified": true
+    }
+  ]
+}
